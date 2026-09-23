@@ -2,6 +2,8 @@
 
 import sys
 import logging
+import utils.transport
+import utils.session
 logger = logging.getLogger("opencl-embed-kernel")
 
 
